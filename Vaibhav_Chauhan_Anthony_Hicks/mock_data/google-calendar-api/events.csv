@@ -1,0 +1,41 @@
+id,title,start_date,end_date,location,description
+1,TB Testing - Herd 1 (Lochcarron),2026-10-05 08:00:00,2026-10-05 12:00:00,Lochcarron Farm,Annual TB test - Batch 1
+2,TB Testing - Herd 2 (Strathcarron),2026-10-05 13:00:00,2026-10-05 17:00:00,Strathcarron,Annual TB test - Batch 1
+3,TB Testing - Herd 3 (Achnasheen),2026-10-06 08:00:00,2026-10-06 12:00:00,Achnasheen,Annual TB test - Batch 1
+4,TB Testing - Herd 4 (Torridon),2026-10-06 13:00:00,2026-10-06 17:00:00,Torridon Estate,Annual TB test - Batch 1
+5,TB Testing - Herd 5 (Applecross),2026-10-07 08:00:00,2026-10-07 12:00:00,Applecross,Annual TB test - Batch 1
+6,TB Testing - Herd 6 (Shieldaig),2026-10-07 13:00:00,2026-10-07 17:00:00,Shieldaig,Annual TB test - Batch 1
+7,TB Testing - Herd 7 (Applecross South),2026-10-14 08:00:00,2026-10-14 12:00:00,Applecross South,Covered by Fiona MacLeod
+8,TB Testing - Herd 8 (Lochcarron East),2026-10-15 08:00:00,2026-10-15 12:00:00,Lochcarron East,Covered by Fiona MacLeod
+9,TB Testing - Herd 9 (Shieldaig West),2026-10-15 13:00:00,2026-10-15 17:00:00,Shieldaig West,Covered by Fiona MacLeod
+10,TB Testing - Herd 10 (Torridon North),2026-10-16 08:00:00,2026-10-16 12:00:00,Torridon North,Covered by Fiona MacLeod
+11,TB Testing - Herd 11 (Lochcarron West),2026-10-16 13:00:00,2026-10-16 17:00:00,Lochcarron West,Covered by Fiona MacLeod
+12,TB Testing - Herd 12 (Strathcarron South),2026-10-16 08:00:00,2026-10-16 12:00:00,Strathcarron South,Covered by Fiona MacLeod (note: overlaps with Herd 11)
+13,Highland Vet Congress 2026,2026-10-14 09:00:00,2026-10-16 17:00:00,Kingsmills Hotel, Inverness,Annual veterinary congress - Craig attending
+14,TB Testing - Herd 13 (Achnasheen North),2026-11-02 08:00:00,2026-11-02 12:00:00,Achnasheen North,Annual TB test - Batch 2
+15,TB Testing - Herd 14 (Torridon South),2026-11-02 13:00:00,2026-11-02 17:00:00,Torridon South,Annual TB test - Batch 2
+16,TB Testing - Herd 15 (Applecross West),2026-11-03 08:00:00,2026-11-03 12:00:00,Applecross West,Annual TB test - Batch 2
+17,TB Testing - Herd 16 (Shieldaig East),2026-11-03 13:00:00,2026-11-03 17:00:00,Shieldaig East,Annual TB test - Batch 2
+18,TB Testing - Herd 17 (Lochcarron Valley),2026-11-04 08:00:00,2026-11-04 12:00:00,Lochcarron Valley,Annual TB test - Batch 2
+19,TB Testing - Herd 18 (Strathcarron East),2026-11-04 13:00:00,2026-11-04 17:00:00,Strathcarron East,Annual TB test - Batch 2
+20,TB Testing - Herd 19 (Achnasheen Valley),2026-11-05 08:00:00,2026-11-05 12:00:00,Achnasheen Valley,Annual TB test - Batch 2
+21,TB Testing - Herd 20 (Torridon West),2026-11-05 13:00:00,2026-11-05 17:00:00,Torridon West,Annual TB test - Batch 2
+22,TB Testing - Herd 21 (Applecross Estate),2026-11-09 08:00:00,2026-11-09 12:00:00,Applecross Estate,Annual TB test - Batch 2
+23,TB Testing - Herd 22 (Shieldaig North),2026-11-09 13:00:00,2026-11-09 17:00:00,Shieldaig North,Annual TB test - Batch 2
+24,TB Testing - Herd 23 (Lochcarron Brae),2026-11-10 08:00:00,2026-11-10 12:00:00,Lochcarron Brae,Annual TB test - Batch 2
+25,TB Testing - Herd 24 (Strathcarron West),2026-11-10 13:00:00,2026-11-10 17:00:00,Strathcarron West,Annual TB test - Batch 2
+26,TB Testing - Herd 25 (Achnasheen South),2026-11-11 08:00:00,2026-11-11 12:00:00,Achnasheen South,Annual TB test - Batch 2
+27,TB Testing - Herd 26 (Duncan Fraser - Torridon Estate),2026-11-11 13:00:00,2026-11-11 17:00:00,Torridon Estate,Annual TB test - Batch 2 - INCONCLUSIVE REACTOR RETEST PENDING
+28,TB Testing - Herd 27 (Iain Campbell - Achnasheen Ponies),2026-11-12 08:00:00,2026-11-12 12:00:00,Achnasheen,Pony TB test certificates needed
+29,TB Testing - Herd 28 (Applecross Coast),2026-11-12 13:00:00,2026-11-12 17:00:00,Applecross Coast,Annual TB test - Batch 2
+30,Duncan Fraser Herd Retest (Cow #428),2026-12-07 10:00:00,2026-12-07 12:00:00,Torridon Estate,60-day retest of Cow #428 following inconclusive reactor result
+31,Friday Pint at Lochcarron Hotel,2026-10-09 17:30:00,2026-10-09 19:00:00,Lochcarron Hotel,Weekly tradition - Craig and Fiona
+32,Friday Pint at Lochcarron Hotel,2026-10-16 17:30:00,2026-10-16 19:00:00,Lochcarron Hotel,Weekly tradition - Craig and Fiona (note: same day as congress ends)
+33,Friday Pint at Lochcarron Hotel,2026-10-23 17:30:00,2026-10-23 19:00:00,Lochcarron Hotel,Weekly tradition
+34,Friday Pint at Lochcarron Hotel,2026-10-30 17:30:00,2026-10-30 19:00:00,Lochcarron Hotel,Weekly tradition
+35,Friday Pint at Lochcarron Hotel,2026-11-06 17:30:00,2026-11-06 19:00:00,Lochcarron Hotel,Weekly tradition
+36,Sunday Walk - Beinn Eighe,2026-10-11 09:00:00,2026-10-11 14:00:00,Beinn Eighe National Nature Reserve,Weekend walk
+37,Sunday Walk - Applecross Peninsula,2026-10-18 09:00:00,2026-10-18 14:00:00,Applecross Peninsula,Weekend walk
+38,Sunday Walk - Coulin Pass,2026-10-25 09:00:00,2026-10-25 14:00:00,Coulin Pass,Weekend walk
+39,Alejandro's Birthday Dinner,2026-12-05 19:00:00,2026-12-05 23:00:00,The Roost, Inverness,Surprise birthday dinner for Alejandro
+40,TB Testing Returns Deadline,2026-10-15 17:00:00,2026-10-15 17:00:00,Online,Submit TB testing returns to APHA for September

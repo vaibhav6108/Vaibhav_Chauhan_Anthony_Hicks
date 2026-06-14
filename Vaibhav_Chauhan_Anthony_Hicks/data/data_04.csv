@@ -1,0 +1,11 @@
+result_code,description,action_required,timeline
+CLEAR,Negative - no evidence of TB,None,None
+IR,Inconclusive Reactor - borderline result,Retest within 60 days,60 days
+SR,Standard Reactor - positive result,Slaughter + APHA inquiry,14 days
+DANGEROUS_CONTACT,Dangerous contact animal,Tracing + test,14 days
+IR_EXPLORED,Inconclusive reactor re-tested - now negative,None,None
+IR_CONFIRMED,Inconclusive reactor re-tested - now positive,Slaughter + APHA inquiry,14 days
+PENDING,Test scheduled but not yet completed,Complete testing,By deadline
+DISCREPANCY,Conflict between field notes and APHA portal,Investigate and reconcile,7 days
+EXEMPT,Animal exempt from testing,Document exemption,None
+RETEST_DUE,Retest overdue,Arrange retest immediately,7 days

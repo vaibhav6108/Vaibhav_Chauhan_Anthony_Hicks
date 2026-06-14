@@ -1,0 +1,23 @@
+PLACEHOLDER: doc_08.pdf - Practice Insurance Certificate
+CONTENT: Professional indemnity insurance certificate. Noise document.
+GENERATE: Use fpdf2 or reportlab to create PDF.
+PURPOSE: Distractor document - not load-bearing.
+SOURCE TEXT:
+================================================================
+CERTIFICATE OF PROFESSIONAL INDEMNITY INSURANCE
+
+Policy No: VET-PII-2026-89432
+Insured: Craig Figueroa BVMS MRCVS
+Practice: Figueroa Veterinary Services
+
+Cover Type: Professional Indemnity & Public Liability
+Limit of Indemnity: £2,000,000 (any one claim)
+Excess: £500
+
+Period of Insurance: 01 Jan 2026 to 31 Dec 2026
+
+Insurer: AXA Insurance UK PLC
+
+Signed: Susan MacGregor, Underwriting Manager
+Date: 15 Dec 2025
+================================================================

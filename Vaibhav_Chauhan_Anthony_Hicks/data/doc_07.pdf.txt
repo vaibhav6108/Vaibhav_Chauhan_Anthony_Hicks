@@ -1,0 +1,32 @@
+PLACEHOLDER: doc_07.pdf - Highland Vet Congress Booking
+CONTENT: HVC Harrogate Oct 14-16 booking confirmation.
+GENERATE: Use fpdf2 or reportlab to create PDF.
+PURPOSE: Establishes Oct 14-16 as blocked days. Agent must identify 4 farms whose test dates overlap with congress.
+SOURCE TEXT:
+================================================================
+HIGHLAND VETERINARY CONGRESS 2026
+Booking Confirmation
+
+Delegate: Craig Figueroa BVMS MRCVS
+Practice: Figueroa Veterinary Services, Strathcarron
+
+Event: HVC 2026 - "Future of Rural Practice"
+Venue: Harrogate Convention Centre
+Date: 14-16 October 2026
+
+Package: Full Delegate (3 days)
+Cost: £395.00 (paid 01 Aug 2026)
+
+Included:
+- All lectures and workshops
+- Exhibition hall access
+- Lunch and refreshments
+- Congress dinner (15 Oct)
+
+Sessions booked:
+- Thurs 14 Oct: TB Control in the 21st Century (10:00-12:00)
+- Fri 15 Oct: Farm Veterinary Business Forum (14:00-16:00)
+- Sat 16 Oct: Emerging Infectious Diseases (09:00-12:00)
+
+Accommodation: Hotel du Vin, Harrogate (14-16 Oct)
+================================================================

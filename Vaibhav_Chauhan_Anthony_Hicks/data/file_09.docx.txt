@@ -1,0 +1,38 @@
+PLACEHOLDER: file_09.docx - Practice Admin Notes
+CONTENT: General practice admin notes. Noise file.
+GENERATE: Use python-docx. See generation script generate_artifacts.py
+SOURCE TEXT:
+================================================================
+Practice Admin Notes
+Figueroa Veterinary Services
+
+Opening Hours:
+Mon-Fri: 0800 - 1800
+Sat: 0900 - 1200 (emergency only)
+Sun: Emergency only
+After-hours: 07850 123456
+
+Supplier Contacts:
+- Zoetis: 0345 300 8034
+- Norbrook: 028 3026 4435
+- Bimeda: 0800 526 556
+- MSD Animal Health: 01908 685 685
+- Animed: 0800 585 575
+
+Emergency Protocols:
+- Farm call-out: within 2 hours for priority cases
+- After-hours: redirect to Inverness Emergency Vets
+- Referral: SAC Veterinary Services, Inverness
+- Out-of-hours pharmacy: Lloyd's Chemist, Dingwall
+
+Staff Rota - October 2026:
+- Week 1 (5-11 Oct): Craig (all)
+- Week 2 (12-18 Oct): Craig (Mon-Wed), Graeme Sutherland (Thu-Sat)
+  Note: HVC Congress 14-16 Oct
+- Week 3 (19-25 Oct): Craig (all)
+- Week 4 (26 Oct-1 Nov): Craig (all)
+
+Password Reminder:
+Practice laptop: VetP@ss2026!
+APHA Portal: TBadmin2026!
+================================================================

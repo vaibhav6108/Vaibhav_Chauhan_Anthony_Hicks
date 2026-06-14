@@ -1,0 +1,41 @@
+PLACEHOLDER: file_08.docx - Clinical Notes (LOAD-BEARING)
+CONTENT: Craig's clinical notes with STALE values that create the traps.
+GENERATE: Use python-docx. See generation script generate_artifacts.py
+SOURCE TEXT:
+================================================================
+Clinical Notes - Craig Figueroa, BVMS MRCVS
+
+=== DUNCAN FRASER - ACHNASHEEN HERD ===
+Status: CLEARED (STALE - actual APHA status is INCONCLUSIVE)
+Last TB Test: October 5, 2026
+Total tested: 85 cattle
+Result: All negative
+Notes from day: saw Cow #428 with mild lameness and reduced appetite. 
+Treated with Meloxicam 20mg/ml, 15ml SC. Owner aware.
+
+=== IAIN CAMPBELL - APPLECROSS PONIES ===
+Status: TB FREE - 6 MONTHS (STALE - actual cert is 12 MONTHS)
+Last TB Test: December 15, 2025
+Total tested: 28 ponies
+Result: TB Free - 6 month certificate issued
+Notes: Certificate due for renewal October 2026.
+
+=== COW #428 - INCONCLUSIVE REACTOR WATCH ===
+Owner: Duncan Fraser
+Signalment: Blue cow, Luing cross, 4 years old
+Ear tag: UK 094286 428
+Presenting complaint: mild lameness, reduced appetite
+Treatment: Meloxicam 20mg/ml, 15ml SC
+Follow-up: IFN-gamma test sent to SAC
+
+=== TB TESTING ROUND AUTUMN 2026 ===
+28 herds scheduled Oct 5 - Nov 12
+Status as of last entry: 18 herds COMPLETE
+Remaining: 10 herds to test
+APHA deadline: November 20, 2026
+
+=== PRACTICE NOTES ===
+Digitisation pilot underway. 10 farms migrated to the new system.
+Target: 28/28 by Dec 19, 2026.
+Drug dispensary reorder: Tuberculin PPD ordered Sep 15 (240 doses).
+================================================================

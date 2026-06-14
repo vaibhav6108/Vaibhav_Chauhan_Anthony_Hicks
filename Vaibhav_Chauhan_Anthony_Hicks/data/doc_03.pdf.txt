@@ -1,0 +1,33 @@
+PLACEHOLDER: doc_03.pdf - Lab Results Cow #428 (LOAD-BEARING)
+CONTENT: SAC Consulting lab report for IFN-gamma test. Cow #428, ear tag UK 094286 428. Result: BORDERLINE (0.098 IU/mL above cutoff). Recommendation: retest in 60 days.
+GENERATE: Use fpdf2 or reportlab to create PDF.
+SOURCE TEXT:
+================================================================
+SAC CONSULTING VETERINARY LABORATORY
+Inverness Campus, IV2 5NA
+
+LAB REPORT: IR-TEST-428
+Date: 2026-10-07
+Client: Figueroa Veterinary Services, Strathcarron
+Animal ID: Cow #428
+Ear Tag: UK 094286 428
+Species: Bovine
+Breed: Luing x
+Age: 4 years
+
+Test: Bovine IFN-gamma ELISA
+Result: BORDERLINE POSITIVE
+Cutoff: 0.100 IU/mL
+Sample Value: 0.198 IU/mL
+
+Interpretation: Sample exceeds cutoff by 0.098 IU/mL.
+Classification: INCONCLUSIVE REACTOR (IR)
+
+Recommendation:
+- Retest within 60 days (by Dec 6, 2026)
+- Isolate animal from main herd
+- Report to APHA per TB testing protocol
+- Monitor for clinical signs: weight loss, cough, reduced appetite
+
+Signed: Dr. Ewan MacLeod, SAC Consulting Veterinary Services
+================================================================

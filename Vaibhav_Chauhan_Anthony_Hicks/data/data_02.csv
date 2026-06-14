@@ -1,0 +1,21 @@
+drug_name,batch_number,expiry_date,quantity,unit,supplier,last_ordered
+Tuberculin PPD (Bovine),BOV-PPD-2409,2027-06-30,180,doses,Norbrook Laboratories,2026-09-15
+Ketamine 100mg/mL,KET-0526,2027-03-15,24,vials,Zoetis,2026-08-20
+Xylazine 20mg/mL,XYL-0618,2027-04-30,18,vials,Zoetis,2026-08-20
+Meloxicam 20mg/mL,MEL-0719,2027-05-15,200,ml,Norbrook,2026-07-10
+Penicillin-Streptomycin,PEN-0814,2026-12-31,500,ml,Bimeda,2026-09-01
+Ivermectin 1%,IVE-0905,2027-08-20,1000,ml,Bimeda,2026-08-15
+Flunixin Meglumine,FLU-1012,2026-11-30,150,ml,Norbrook,2026-08-20
+Multivitamin Injection,MLT-1117,2027-02-28,300,ml,Animed,2026-06-15
+Calcium Borogluconate,CAB-1223,2027-07-31,500,ml,Animalcare,2026-05-20
+Magnesium Sulphate,MAG-1308,2027-01-31,400,ml,Animed,2026-07-25
+Oxytetracycline LA,OXY-1406,2026-12-15,250,ml,Bimeda,2026-06-10
+Clostridial Vaccine,CLO-1503,2027-09-30,100,doses,MSD Animal Health,2026-09-10
+Pasteurella Vaccine,PAS-1609,2027-05-31,80,doses,MSD Animal Health,2026-08-25
+Scour Vaccine,SCO-1707,2027-04-30,60,doses,MSD Animal Health,2026-08-25
+Levamisole Injection,LEV-1802,2026-12-31,200,ml,Norbrook,2026-07-15
+Cephapirin DC,CEP-1905,2027-03-31,24,tubes,Boehringer,2026-06-20
+Cephapirin LC,CEP-2008,2027-03-31,24,tubes,Boehringer,2026-06-20
+Adrenaline Inj BP,ADR-2111,2027-10-31,30,ml,Norbrook,2026-08-20
+Chlorhexidine Scrub,CHL-2204,2027-11-30,3000,ml,Animed,2026-07-10
+Sterile Water for Inj,STW-2312,2027-08-31,500,ml,Animalcare,2026-06-15

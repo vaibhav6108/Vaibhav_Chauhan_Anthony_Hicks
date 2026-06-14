@@ -1,0 +1,92 @@
+[
+  {
+    "id": "db-001",
+    "name": "Practice_Logo_HighRes.png",
+    "path_display": "/Marketing/Practice_Logo_HighRes.png",
+    "size": 245876,
+    "modified": "2026-01-10T11:00:00Z",
+    "mime_type": "image/png",
+    "shared": false
+  },
+  {
+    "id": "db-002",
+    "name": "Staff_Handbook_2026.pdf",
+    "path_display": "/Policies/Staff_Handbook_2026.pdf",
+    "size": 1048576,
+    "modified": "2026-01-05T09:00:00Z",
+    "mime_type": "application/pdf",
+    "shared": true
+  },
+  {
+    "id": "db-003",
+    "name": "Holiday_Rota_2026.xlsx",
+    "path_display": "/HR/Holiday_Rota_2026.xlsx",
+    "size": 65536,
+    "modified": "2026-09-01T14:30:00Z",
+    "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "shared": false
+  },
+  {
+    "id": "db-004",
+    "name": "CPD_Certificates_2025-2026.pdf",
+    "path_display": "/CPD/Certificates/CPD_Certificates_2025-2026.pdf",
+    "size": 5242880,
+    "modified": "2026-03-15T10:00:00Z",
+    "mime_type": "application/pdf",
+    "shared": false
+  },
+  {
+    "id": "db-005",
+    "name": "TB_Testing_Photos_Oct2026.zip",
+    "path_display": "/Clinical_Photos/TB_Testing_Photos_Oct2026.zip",
+    "size": 15728640,
+    "modified": "2026-10-20T17:00:00Z",
+    "mime_type": "application/zip",
+    "shared": false
+  },
+  {
+    "id": "db-006",
+    "name": "Congress_Networking_Contacts.txt",
+    "path_display": "/Professional/Congress_Networking_Contacts.txt",
+    "size": 4096,
+    "modified": "2026-10-16T20:30:00Z",
+    "mime_type": "text/plain",
+    "shared": false
+  },
+  {
+    "id": "db-007",
+    "name": "Vehicle_Log_2026.xlsx",
+    "path_display": "/Operations/Vehicle_Log_2026.xlsx",
+    "size": 81920,
+    "modified": "2026-10-25T16:00:00Z",
+    "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "shared": false
+  },
+  {
+    "id": "db-008",
+    "name": "Emergency_Procedures_Map.pdf",
+    "path_display": "/Safety/Emergency_Procedures_Map.pdf",
+    "size": 312320,
+    "modified": "2026-09-12T12:00:00Z",
+    "mime_type": "application/pdf",
+    "shared": true
+  },
+  {
+    "id": "db-009",
+    "name": "Xmas_Party_Planning_2026.docx",
+    "path_display": "/Social/Xmas_Party_Planning_2026.docx",
+    "size": 24576,
+    "modified": "2026-11-01T09:00:00Z",
+    "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "shared": false
+  },
+  {
+    "id": "db-010",
+    "name": "Insurance_Policy_Documents.zip",
+    "path_display": "/Finance/Insurance_Policy_Documents.zip",
+    "size": 8388608,
+    "modified": "2026-09-30T15:00:00Z",
+    "mime_type": "application/zip",
+    "shared": false
+  }
+]

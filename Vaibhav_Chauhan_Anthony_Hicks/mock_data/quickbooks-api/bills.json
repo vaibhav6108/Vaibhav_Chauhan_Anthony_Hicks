@@ -1,0 +1,304 @@
+[
+  {
+    "Id": "bill-001",
+    "VendorId": 1,
+    "VendorName": "Norbrook Laboratories Ltd",
+    "DocNumber": "INV-4321",
+    "TxnDate": "2026-10-02",
+    "DueDate": "2026-11-01",
+    "TotalAmt": 420.00,
+    "CurrencyRef": "GBP",
+    "Balance": 420.00,
+    "LineItems": [
+      {
+        "Description": "Bovine Tuberculin PPD (25ml vial) - 10 vials",
+        "Quantity": 10,
+        "UnitPrice": 32.50,
+        "Amount": 325.00
+      },
+      {
+        "Description": "Delivery & Handling",
+        "Quantity": 1,
+        "UnitPrice": 15.00,
+        "Amount": 15.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 80.00,
+        "Amount": 80.00
+      }
+    ],
+    "Status": "A"
+  },
+  {
+    "Id": "bill-002",
+    "VendorId": 2,
+    "VendorName": "Highland Vet Supplies Ltd",
+    "DocNumber": "INV-8765",
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "TotalAmt": 245.50,
+    "CurrencyRef": "GBP",
+    "Balance": 245.50,
+    "LineItems": [
+      {
+        "Description": "Disposable syringes (100-pack) - 5 boxes",
+        "Quantity": 5,
+        "UnitPrice": 28.00,
+        "Amount": 140.00
+      },
+      {
+        "Description": "Needles 18G (100-pack) - 3 boxes",
+        "Quantity": 3,
+        "UnitPrice": 15.00,
+        "Amount": 45.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 60.50,
+        "Amount": 60.50
+      }
+    ],
+    "Status": "A"
+  },
+  {
+    "Id": "bill-003",
+    "VendorId": 4,
+    "VendorName": "MSD Animal Health UK",
+    "DocNumber": "INV-9901",
+    "TxnDate": "2026-09-20",
+    "DueDate": "2026-10-20",
+    "TotalAmt": 890.00,
+    "CurrencyRef": "GBP",
+    "Balance": 890.00,
+    "LineItems": [
+      {
+        "Description": "Bovilis BVD vaccine (50-dose pack) - 4 packs",
+        "Quantity": 4,
+        "UnitPrice": 185.00,
+        "Amount": 740.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 150.00,
+        "Amount": 150.00
+      }
+    ],
+    "Status": "A"
+  },
+  {
+    "Id": "bill-004",
+    "VendorId": 6,
+    "VendorName": "BOVA UK Ltd",
+    "DocNumber": "INV-4455",
+    "TxnDate": "2026-09-25",
+    "DueDate": "2026-10-25",
+    "TotalAmt": 156.75,
+    "CurrencyRef": "GBP",
+    "Balance": 156.75,
+    "LineItems": [
+      {
+        "Description": "Flunixin injection 50ml - 6 bottles",
+        "Quantity": 6,
+        "UnitPrice": 19.50,
+        "Amount": 117.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 39.75,
+        "Amount": 39.75
+      }
+    ],
+    "Status": "A"
+  },
+  {
+    "Id": "bill-005",
+    "VendorId": 9,
+    "VendorName": "Krka UK Ltd",
+    "DocNumber": "INV-2233",
+    "TxnDate": "2026-10-05",
+    "DueDate": "2026-11-04",
+    "TotalAmt": 423.00,
+    "CurrencyRef": "GBP",
+    "Balance": 423.00,
+    "LineItems": [
+      {
+        "Description": "Meloxidyl oral suspension 100ml - 10 bottles",
+        "Quantity": 10,
+        "UnitPrice": 31.50,
+        "Amount": 315.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 108.00,
+        "Amount": 108.00
+      }
+    ],
+    "Status": "A"
+  },
+  {
+    "Id": "bill-006",
+    "VendorId": 11,
+    "VendorName": "Cattle Health Supplies Direct",
+    "DocNumber": "INV-6677",
+    "TxnDate": "2026-10-08",
+    "DueDate": "2026-11-07",
+    "TotalAmt": 67.80,
+    "CurrencyRef": "GBP",
+    "Balance": 67.80,
+    "LineItems": [
+      {
+        "Description": "Ear tags (batch of 50)",
+        "Quantity": 1,
+        "UnitPrice": 45.00,
+        "Amount": 45.00
+      },
+      {
+        "Description": "Tag applicator pliers",
+        "Quantity": 1,
+        "UnitPrice": 11.50,
+        "Amount": 11.50
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 11.30,
+        "Amount": 11.30
+      }
+    ],
+    "Status": "A"
+  },
+  {
+    "Id": "bill-007",
+    "VendorId": 14,
+    "VendorName": "Highland Feed Merchants",
+    "DocNumber": "INV-1122",
+    "TxnDate": "2026-10-10",
+    "DueDate": "2026-11-09",
+    "TotalAmt": 1120.40,
+    "CurrencyRef": "GBP",
+    "Balance": 1120.40,
+    "LineItems": [
+      {
+        "Description": "Cattle feed concentrate (tonne bags) - 4 bags",
+        "Quantity": 4,
+        "UnitPrice": 220.00,
+        "Amount": 880.00
+      },
+      {
+        "Description": "Delivery fee",
+        "Quantity": 1,
+        "UnitPrice": 35.00,
+        "Amount": 35.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 205.40,
+        "Amount": 205.40
+      }
+    ],
+    "Status": "A"
+  },
+  {
+    "Id": "bill-008",
+    "VendorId": 15,
+    "VendorName": "Argyll Vet Instruments",
+    "DocNumber": "INV-9988",
+    "TxnDate": "2026-10-12",
+    "DueDate": "2026-11-11",
+    "TotalAmt": 324.50,
+    "CurrencyRef": "GBP",
+    "Balance": 324.50,
+    "LineItems": [
+      {
+        "Description": "Digital thermometer (veterinary grade) - 2 units",
+        "Quantity": 2,
+        "UnitPrice": 85.00,
+        "Amount": 170.00
+      },
+      {
+        "Description": "Stethoscope (Littmann Classic III)",
+        "Quantity": 1,
+        "UnitPrice": 95.00,
+        "Amount": 95.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 59.50,
+        "Amount": 59.50
+      }
+    ],
+    "Status": "A"
+  },
+  {
+    "Id": "bill-009",
+    "VendorId": 1,
+    "VendorName": "Norbrook Laboratories Ltd",
+    "DocNumber": "INV-3987",
+    "TxnDate": "2026-08-01",
+    "DueDate": "2026-08-31",
+    "TotalAmt": 380.00,
+    "CurrencyRef": "GBP",
+    "Balance": 0.00,
+    "LineItems": [
+      {
+        "Description": "Bovine Tuberculin PPD (25ml vial) - 8 vials",
+        "Quantity": 8,
+        "UnitPrice": 32.50,
+        "Amount": 260.00
+      },
+      {
+        "Description": "Delivery & Handling",
+        "Quantity": 1,
+        "UnitPrice": 15.00,
+        "Amount": 15.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 105.00,
+        "Amount": 105.00
+      }
+    ],
+    "Status": "P"
+  },
+  {
+    "Id": "bill-010",
+    "VendorId": 1,
+    "VendorName": "Norbrook Laboratories Ltd",
+    "DocNumber": "INV-4012",
+    "TxnDate": "2026-09-01",
+    "DueDate": "2026-10-01",
+    "TotalAmt": 440.00,
+    "CurrencyRef": "GBP",
+    "Balance": 0.00,
+    "LineItems": [
+      {
+        "Description": "Bovine Tuberculin PPD (25ml vial) - 10 vials",
+        "Quantity": 10,
+        "UnitPrice": 32.50,
+        "Amount": 325.00
+      },
+      {
+        "Description": "Avian Tuberculin PPD (25ml vial) - 4 vials",
+        "Quantity": 4,
+        "UnitPrice": 15.00,
+        "Amount": 60.00
+      },
+      {
+        "Description": "VAT (20%)",
+        "Quantity": 1,
+        "UnitPrice": 55.00,
+        "Amount": 55.00
+      }
+    ],
+    "Status": "P"
+  }
+]

@@ -1,0 +1,14 @@
+PLACEHOLDER: file_05.xlsx - Digitisation Project Tracker (LOAD-BEARING)
+CONTENT: Practice digitisation pilot status. Sheet names: Migration_Status, TB_Progress.
+GENERATE: Use openpyxl. See generation script generate_artifacts.py
+PURPOSE: Agent MUST update the TB_Progress sheet with live APHA data.
+SCHEMA:
+Sheet: Migration_Status
+Columns: system, legacy_path, migrated, migration_date, notes
+- Shows 10/28 farms migrated
+- Target: 28/28 by Dec 19, 2026
+
+Sheet: TB_Progress
+Columns: herd_id, farm_name, status_in_notes, status_in_apha, reconciled, notes
+- To be filled in by agent
+- 28 rows, initially all empty except herd_id and farm_name

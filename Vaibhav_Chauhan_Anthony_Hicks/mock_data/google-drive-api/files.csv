@@ -1,0 +1,21 @@
+id,name,mime_type,parent_id,modified_date,size_bytes
+1,TB_Testing_Schedule.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-09-28 14:30:00,184320
+2,Practice_Finance_Q3.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-09-30 17:00:00,245760
+3,Drug_Inventory.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,5,2026-10-01 09:15:00,102400
+4,Herd_Health_Records.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-10-02 11:00:00,512000
+5,Clinical_Database,application/vnd.google-apps.folder,root,2026-09-01 08:00:00,0
+6,Clinical_Notes_Duncan_Fraser.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,2026-10-03 16:45:00,65536
+7,Clinical_Notes_Iain_Campbell.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,2026-10-08 11:30:00,45568
+8,TB_Testing_Protocol_2026.pdf,application/pdf,root,2026-01-15 10:00:00,294912
+9,APHA_Returns_Form_Template.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-09-01 08:30:00,73728
+10,Q3_Drug_Dispensing_Log.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-10-20 15:00:00,81920
+11,Staff_Rota_Oct_Nov.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-09-25 09:00:00,61440
+12,Congress_Presentations_HVC2026.pdf,application/pdf,root,2026-10-10 12:00:00,1572864
+13,Lab_Results_September.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-10-01 10:00:00,98304
+14,APHA_Correspondence_Log.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-10-01 10:30:00,40960
+15,Continuing_Professional_Development_2026.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,root,2026-10-05 14:00:00,143360
+16,TB_Testing_Equipment_Checklist.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,root,2026-09-20 11:00:00,32768
+17,Farm_Map_References.pdf,application/pdf,root,2026-09-10 15:00:00,212992
+18,Norbrook_Order_History.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-10-11 10:00:00,57344
+19,Vaccination_Schedule_2026.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,root,2026-09-05 09:00:00,126976
+20,Bank_Statements_Q3,application/vnd.google-apps.folder,root,2026-10-01 08:00:00,0

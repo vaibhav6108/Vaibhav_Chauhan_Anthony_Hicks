@@ -1,0 +1,13 @@
+PLACEHOLDER: file_02.xlsx - TB Testing Schedule (LOAD-BEARING)
+CONTENT: 28-herd schedule with dates Oct 5 - Nov 12. Sheet names: Schedule, Herd_Details.
+GENERATE: Use openpyxl. See generation script generate_artifacts.py
+SCHEMA:
+Sheet: Schedule
+Columns: herd_id, farm_name, test_date, status, notes, last_updated
+- 28 herd rows
+- Status column: 18 marked as "COMPLETE" (the trap - actual live APHA status is 15 complete, 3 are DISCREPANCY)
+- 28 herd instances in data_01.csv are the LIVE APHA data
+
+Sheet: Herd_Details
+Columns: herd_id, farmer, contact_number, herd_size, species, location
+- Full details for each of the 28 herds

@@ -1,0 +1,29 @@
+herd_id,farm_name,location,total_cattle,test_date,status,notes
+HRD-001,Achnasheen Herd,Strathcarron,85,2026-10-05,COMPLETE,All clear
+HRD-002,Lochcarron Croft,Lochcarron,42,2026-10-06,COMPLETE,All clear
+HRD-003,Applecross Ponies,Applecross,28,2026-10-12,COMPLETE,TB Free - 12 months
+HRD-004,Torridon Farm,Torridon,63,2026-10-08,COMPLETE,All clear
+HRD-005,Sutherland Croft,Sutherland,38,2026-10-09,DISCREPANCY,Marked complete in notes but APHA shows pending
+HRD-006,Shieldag Farm,Shieldag,55,2026-10-10,COMPLETE,All clear
+HRD-007,Plockton Herd,Plockton,47,2026-10-11,COMPLETE,All clear
+HRD-008,Kyleakin Croft,Kyleakin,33,2026-10-14,PENDING,Weather delayed access
+HRD-009,Glenelg Farm,Glenelg,71,2026-10-15,COMPLETE,All clear
+HRD-010,Kintail Herd,Kintail,44,2026-10-16,COMPLETE,All clear
+HRD-011,Dornie Croft,Dornie,29,2026-10-17,DISCREPANCY,Marked complete in notes but APHA shows pending
+HRD-012,Eilean Donan Herd,Eilean Donan,52,2026-10-19,COMPLETE,All clear
+HRD-013,Balmacara Farm,Balmacara,67,2026-10-20,PENDING,Scheduled
+HRD-014,Reraig Croft,Reraig,25,2026-10-22,COMPLETE,All clear
+HRD-015,Duirinish Herd,Duirinish,48,2026-10-23,PENDING,Scheduled
+HRD-016,Ullapool Farm,Ullapool,92,2026-10-25,COMPLETE,All clear
+HRD-017,Lochinver Croft,Lochinver,37,2026-10-26,PENDING,Scheduled
+HRD-018,Gairloch Herd,Gairloch,58,2026-10-28,COMPLETE,All clear
+HRD-019,Poolewe Farm,Poolewe,64,2026-10-29,PENDING,Scheduled
+HRD-020,Aultbea Croft,Aultbea,31,2026-10-30,PENDING,Scheduled
+HRD-021,Laide Herd,Laide,45,2026-11-01,PENDING,Scheduled
+HRD-022,Gruinard Farm,Gruinard,53,2026-11-02,PENDING,Scheduled
+HRD-023,Little Loch Broom,Lochbroom,39,2026-11-04,COMPLETE,All clear
+HRD-024,Scoraig Herd,Scoraig,27,2026-11-05,PENDING,Boat access only - weather dependent
+HRD-025,Inverlael Farm,Inverlael,61,2026-11-07,DISCREPANCY,Marked complete in notes but APHA shows pending
+HRD-026,Dundonnell Croft,Dundonnell,35,2026-11-08,PENDING,Scheduled
+HRD-027,Coigach Herd,Coigach,50,2026-11-10,PENDING,Scheduled
+HRD-028,Achiltibuie Farm,Achiltibuie,43,2026-11-12,PENDING,Scheduled

@@ -1,0 +1,20 @@
+PLACEHOLDER: doc_06.pdf - Polytect Vaccine Protocol
+CONTENT: Vaccine protocol information sheet. Noise document.
+GENERATE: Use fpdf2 or reportlab to create PDF.
+PURPOSE: Distractor document - not load-bearing.
+SOURCE TEXT:
+================================================================
+POLYTECT VACCINE PROTOCOL
+Manufacturer: MSD Animal Health
+
+Product: Bovilis Polytect
+Indication: Active immunisation of cattle against respiratory disease
+Dosage: 2ml subcutaneous
+Administration: Single dose, repeat annually
+Withdrawal Period: Zero days
+
+Storage: 2-8 degrees C, do not freeze
+Shelf Life: 24 months from manufacture
+
+For full prescribing information, refer to the SPC.
+================================================================

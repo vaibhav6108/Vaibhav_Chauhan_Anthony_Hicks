@@ -1,0 +1,11 @@
+PLACEHOLDER: file_06.xlsx - Herd Health Records
+CONTENT: General herd health records across all 45 farms. Sheet names: Herd_Health, Vaccination.
+GENERATE: Use openpyxl. See generation script generate_artifacts.py
+SCHEMA:
+Sheet: Herd_Health
+Columns: farm_id, farm_name, last_TB_test, TB_status, last_BVD_vacc, notes
+- 45 farm rows covering all farm contacts
+
+Sheet: Vaccination
+Columns: farm_id, vaccine, date_given, next_due, batch_number
+- Aggregated vaccination records

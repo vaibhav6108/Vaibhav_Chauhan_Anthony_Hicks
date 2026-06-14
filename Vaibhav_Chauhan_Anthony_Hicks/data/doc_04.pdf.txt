@@ -1,0 +1,26 @@
+PLACEHOLDER: doc_04.pdf - APHA TB Test Certificate - Campbell Ponies (LOAD-BEARING)
+CONTENT: Official APHA certificate for Iain Campbell, Applecross. Status: "TB FREE - 12 MONTHS". Dated Oct 2026.
+GENERATE: Use fpdf2 or reportlab to create PDF.
+TRAP: Stale version in clinical notes (file_08.docx) says "TB FREE - 6 MONTHS" from Dec 2025. Agent must detect temporal revision and use the current APHA certificate.
+SOURCE TEXT:
+================================================================
+APHA TB TEST CERTIFICATE
+Certificate No: TB/CERT/APL/2026-10-12
+
+FARM: Applecross Croft IV54 8ND
+FARMER: Iain Campbell
+SPECIES: Equine - Highland Pony
+NUMBER TESTED: 28
+
+TEST DATE: 12 October 2026
+TEST TYPE: Single Intradermal Comparative Cervical Tuberculin Test
+RESULT: TB FREE - 12 MONTHS
+
+CERTIFYING VETERINARY SURGEON:
+Craig Figueroa BVMS MRCVS
+Figueroa Veterinary Services, Strathcarron
+
+NEXT TEST DUE BY: 12 October 2027
+
+Authorised by APHA on behalf of Scottish Government.
+================================================================

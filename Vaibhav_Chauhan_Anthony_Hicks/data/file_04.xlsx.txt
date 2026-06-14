@@ -1,0 +1,15 @@
+PLACEHOLDER: file_04.xlsx - Practice Finance Q3 2026
+CONTENT: Practice financial records for Q3 2026. Sheet names: Income, Expenses, Tax.
+GENERATE: Use openpyxl. See generation script generate_artifacts.py
+SCHEMA:
+Sheet: Income
+Columns: date, source, description, amount, status
+- Q3 2026 income entries
+
+Sheet: Expenses
+Columns: date, payee, description, amount, category
+- Includes Norbrook £420 invoice as unpaid
+
+Sheet: Tax
+Columns: quarter, net_profit, vat_owed, estimated_tax
+- Q3 projection

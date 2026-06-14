@@ -1,0 +1,11 @@
+InvoiceID,InvoiceNumber,ContactName,Date,DueDate,TotalAmount,Currency,Status,Reference
+INV-001,INV-2026-1001,Highland Veterinary Practice,2026-09-01,2026-10-01,1250.00,GBP,AWAITING_PAYMENT,TB testing services Sept batch 1
+INV-002,INV-2026-1002,Applecross Estate,2026-09-05,2026-10-05,875.50,GBP,PAID,Herd health visit + vaccinations
+INV-003,INV-2026-1003,Torridon Estate (Duncan Fraser),2026-09-10,2026-10-10,2340.00,GBP,AWAITING_PAYMENT,TB testing + general consultation
+INV-004,INV-2026-1004,Achnasheen Pony Stud (Iain Campbell),2026-09-15,2026-10-15,560.00,GBP,AWAITING_PAYMENT,Equine TB testing and certificate issuance
+INV-005,INV-2026-1005,Lochcarron Crofters Association,2026-10-01,2026-10-31,1890.00,GBP,DRAFT,Bulk TB testing discount rate
+INV-006,INV-2026-1006,Shieldaig Community Farm,2026-10-05,2026-11-04,720.00,GBP,AWAITING_PAYMENT,TB testing Batch 1
+INV-007,INV-2026-1007,Strathcarron Estate,2026-10-10,2026-11-09,1100.00,GBP,DRAFT,TB testing + advisory visit
+INV-008,INV-2026-1008,Highland Council Animal Health,2026-10-15,2026-11-14,450.00,GBP,AWAITING_PAYMENT,Equine passport inspections
+INV-009,INV-2026-1009,Ross-shire Farming Co-op,2026-10-20,2026-11-19,1675.00,GBP,AWAITING_PAYMENT,TB testing Batch 2 (bulk rate)
+INV-010,INV-2026-1010,Private: Mrs. Morag Buchanan,2026-10-25,2026-11-24,95.00,GBP,AWAITING_PAYMENT,Border terrier vaccination + health check

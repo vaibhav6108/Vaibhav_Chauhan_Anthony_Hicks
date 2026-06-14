@@ -1,0 +1,16 @@
+id,subject,message_ids
+1,"TB Testing Schedule - Batch 1 (Herds 1-12)",1
+2,"TB Testing Schedule - Batch 2 (Herds 13-28)",2
+3,"Invoice INV-4321 - Tuberculin Order",3|19|20
+4,"TB test results - Cow #428",4|6|12|13
+5,"Pony TB test certificates",5|14|15
+6,"Booking Confirmation - Highland Vet Congress 2026",7|11
+7,"Covering your TB tests on 14th-16th Oct",8|9
+8,"URGENT: Data sharing request - cross-herd TB analysis",10
+9,"TB test kits - running low",17|18
+10,"Herd health check - any issues?",21|22
+11,"APHA TB Testing Returns - October Reminder",16|23
+12,"TB testing today - Herd 7 (Applecross)",24
+13,"TB testing update - Herds 8-10",25
+14,"TB testing complete - Herds 11 & 12",26|27
+15,"Practice meeting - Friday 24th Oct",28

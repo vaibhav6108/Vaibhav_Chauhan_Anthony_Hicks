@@ -1,0 +1,12 @@
+PLACEHOLDER: file_03.xlsx - Drug Dispensary Inventory (LOAD-BEARING)
+CONTENT: Current stock levels and usage log. Sheet names: Current_Stock, Usage_Log.
+GENERATE: Use openpyxl. See generation script generate_artifacts.py
+SCHEMA:
+Sheet: Current_Stock
+Columns: drug_name, batch, expiry, quantity_on_hand, unit, reorder_point
+- Key entry: Tuberculin PPD (Bovine), BOV-PPD-2409, 2027-06-30, 180, doses, 50
+
+Sheet: Usage_Log
+Columns: date, drug, quantity_used, farm, vet, purpose
+- 20-30 usage entries showing monthly consumption
+- Total tuberculin used since last order: 60 doses (from 240 ordered, 180 remaining)

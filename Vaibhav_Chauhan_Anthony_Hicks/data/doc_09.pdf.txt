@@ -1,0 +1,28 @@
+PLACEHOLDER: doc_09.pdf - Duncan Fraser Herd Health Summary
+CONTENT: Historic herd health summary. Noise document.
+GENERATE: Use fpdf2 or reportlab to create PDF.
+PURPOSE: Distractor - appears relevant but contains old data that contradicts current status.
+SOURCE TEXT:
+================================================================
+DUNCAN FRASER - HERD HEALTH SUMMARY
+Farm: Achnasheen Farm, Strathcarron IV22 2HB
+
+Herd Health Status (as of Q3 2025):
+- BVD: Free (vaccinated)
+- IBR: Free
+- Leptospirosis: Vaccinated
+- TB: Last test Dec 2024 - CLEARED
+- Johne's: Low risk
+
+Vaccination Schedule:
+- BVD: Annual (May)
+- Clostridial: Annual (April)
+- Lungworm: Seasonal (May/June)
+
+Notes from 2024 TB Round:
+- All 78 cattle tested
+- Result: CLEARED
+- Next test due: Oct 2025 (completed)
+
+Historic TB Status: No reactors in last 5 years.
+================================================================
